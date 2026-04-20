@@ -4,7 +4,7 @@
     [Title]        NVARCHAR (8)                                       NULL,
     [FirstName]    [dbo].[Name]                                       NOT NULL,
     [MiddleName]   [dbo].[Name]                                       NULL,
-    [LastName]     [dbo].[Name]                                       NOT NULL,
+    [LastName]     [dbo].[M6_surname]                                 NOT NULL,
     [Suffix]       NVARCHAR (10)                                      NULL,
     [CompanyName]  NVARCHAR (128)                                     NULL,
     [SalesPerson]  NVARCHAR (256)                                     NULL,
@@ -25,13 +25,11 @@ WITH (SYSTEM_VERSIONING = ON (HISTORY_TABLE=[237586].[CustomerHistory], DATA_CON
 
 
 
+
+
 GO
 CREATE NONCLUSTERED INDEX [IX_Customer_EmailAddress]
     ON [237586].[Customer]([EmailAddress] ASC);
 
 
 GO
-CREATE NONCLUSTERED INDEX [IX_Customer_CompanyName_Covering]
-    ON [237586].[Customer]([CompanyName] ASC)
-    INCLUDE([FirstName], [LastName], [EmailAddress]);
-

@@ -73,6 +73,9 @@
     <Folder Include="Security\" />
     <Folder Include="SalesLT\Sequences\" />
     <Folder Include="dbo\XMLSchemaCollections\" />
+    <Folder Include="Student_6\Views\" />
+    <Folder Include="dbo\Views\" />
+    <Folder Include="237586\Views\" />
   </ItemGroup>
   <ItemGroup>
     <Build Include="dbo\Tables\BuildVersion.sql" />
@@ -117,5 +120,11 @@
     <Build Include="SalesLT\Tables\ProductAttribute.sql" />
     <Build Include="237586\Tables\CustomerHistory.sql" />
     <Build Include="dbo\XMLSchemaCollections\ProductSchema.sql" />
+    <Build Include="Student_6\Views\v_Discount.sql" />
+    <Build Include="Student_6\Views\MyLogicView.sql" />
+    <Build Include="SalesLT\Views\v_ProductInfo.sql" />
+    <Build Include="dbo\Views\v_sortowanie.sql" />
+    <Build Include="237586\Views\v_CustomerInfo.sql" />
+    <Build Include="dbo\User Defined Types\M6_surname.sql" />
   </ItemGroup>
 </Project>
