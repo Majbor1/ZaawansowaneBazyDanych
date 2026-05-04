@@ -1,0 +1,2 @@
+﻿CREATE USER [CloudSAf69b31b4] FOR LOGIN [CloudSAf69b31b4];
+

@@ -78,53 +78,16 @@
     <Folder Include="237586\Views\" />
   </ItemGroup>
   <ItemGroup>
-    <Build Include="dbo\Tables\BuildVersion.sql" />
-    <Build Include="dbo\Tables\ErrorLog.sql" />
-    <Build Include="SalesLT\Tables\Address.sql" />
-    <Build Include="237586\Tables\CustomerAddress.sql" />
-    <Build Include="SalesLT\Tables\SalesOrderDetail.sql" />
-    <Build Include="SalesLT\Tables\SalesOrderHeader.sql" />
-    <Build Include="SalesLT\Tables\ProductReturn.sql" />
-    <Build Include="Student_6\Tables\ProduktyM.sql" />
-    <Build Include="dbo\Tables\ProductCategories237586.sql" />
-    <Build Include="237586\Tables\Customer.sql" />
     <Build Include="dbo\Tables\ContactMessages.sql" />
-    <Build Include="SalesLT\Tables\ProductModel.sql" />
-    <Build Include="SalesLT\Tables\Vendor.sql" />
-    <Build Include="SalesLT\Tables\ProductDescription.sql" />
-    <Build Include="SalesLT\Tables\ProductVendor.sql" />
-    <Build Include="SalesLT\Tables\ProductBOM.sql" />
-    <Build Include="SalesLT\Tables\Product.sql" />
-    <Build Include="SalesLT\Tables\ProductModelProductDescription.sql" />
-    <Build Include="SalesLT\Tables\VendorPriceHistory.sql" />
-    <Build Include="SalesLT\Tables\ShipmentTrackingEvents.sql" />
-    <Build Include="SalesLT\Tables\ProductCategory.sql" />
-    <Build Include="SalesLT\Views\vProductModelCatalogDescription.sql" />
-    <Build Include="SalesLT\Views\vProductAndDescription.sql" />
-    <Build Include="SalesLT\Views\vGetAllCategories.sql" />
-    <Build Include="dbo\Functions\ufnGetSalesOrderStatusText.sql" />
-    <Build Include="dbo\Functions\ufnGetAllCategories.sql" />
-    <Build Include="dbo\Functions\ufnGetCustomerInformation.sql" />
-    <Build Include="dbo\Stored Procedures\uspPrintError.sql" />
-    <Build Include="dbo\Stored Procedures\uspLogError.sql" />
-    <Build Include="dbo\User Defined Types\AccountNumber.sql" />
-    <Build Include="dbo\User Defined Types\Flag.sql" />
-    <Build Include="dbo\User Defined Types\Name.sql" />
-    <Build Include="dbo\User Defined Types\NameStyle.sql" />
-    <Build Include="dbo\User Defined Types\OrderNumber.sql" />
-    <Build Include="dbo\User Defined Types\Phone.sql" />
-    <Build Include="Security\237586.sql" />
-    <Build Include="Security\SalesLT.sql" />
-    <Build Include="Security\Student_6.sql" />
-    <Build Include="SalesLT\Sequences\SalesOrderNumber.sql" />
-    <Build Include="SalesLT\Tables\ProductAttribute.sql" />
-    <Build Include="237586\Tables\CustomerHistory.sql" />
-    <Build Include="dbo\XMLSchemaCollections\ProductSchema.sql" />
-    <Build Include="Student_6\Views\v_Discount.sql" />
-    <Build Include="Student_6\Views\MyLogicView.sql" />
-    <Build Include="SalesLT\Views\v_ProductInfo.sql" />
-    <Build Include="dbo\Views\v_sortowanie.sql" />
-    <Build Include="237586\Views\v_CustomerInfo.sql" />
-    <Build Include="dbo\User Defined Types\M6_surname.sql" />
+    <Build Include="Security\loginmanager.sql" />
+    <Build Include="Security\dbmanager.sql" />
+    <Build Include="Security\CloudSAf69b31b4.sql" />
+    <Build Include="Security\237586%40student.uek.krakow.pl.sql" />
+    <Build Include="dbo\Functions\fn_sysdac_get_currentusername.sql">
+      <AnsiNulls>Off</AnsiNulls>
+      <QuotedIdentifier>Off</QuotedIdentifier>
+    </Build>
+    <Build Include="dbo\User Defined Types\DatabaseEventTypesInputTable.sql" />
+    <Build Include="dbo\User Defined Types\DatabaseEventsInputTable.sql" />
   </ItemGroup>
 </Project>

@@ -1,0 +1,2 @@
+﻿CREATE USER [237586@student.uek.krakow.pl] FOR EXTERNAL PROVIDER;
+
